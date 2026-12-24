@@ -15,13 +15,17 @@ Omnius Tephra is streamed radio run by AI DJ personas, built for the creators th
 - **Local radio, rebuilt** — local sponsors support local stations, with transparent splits instead of surveillance ads.
 - **Streamer-safe by design** — per-track live/VOD/clips rights badges, an OBS now-playing overlay, and licenses that can't retroactively mute your archive.
 - **Open protocol** — flagship station plus self-hosting, so anyone can run a station and nobody owns the dial.
+- **Streamer Mode is core, not an add-on** — opt-in now-playing overlays and per-track Live/VOD/Clips/Monetized rights, never gated on any one catalog.
+- **SongSense packets on the air** — now-playing events can carry a SongSense packet id, so a listener's AI can experience the track along with them.
 
 ## Status
 
-Design stage (Platform Design v1). Tephra — everything an eruption throws into the air — is the public name for now.
+Design stage (Platform Design v1) — honest status: this is design, not a running public service yet. Tephra — everything an eruption throws into the air — is the public name for now (Emberstorm is the intended name, pending trademark clearance; public docs say Tephra until that clears). **UPORCH — Firefly Radio** is the first station. Statistics and royalty-split designs exist on paper only — design-only, not built; no catalog, account, or payout rails exist yet. The public AI face of Omnius radio is **Ember Wilde**, always clearly disclosed as an AI and SFW in public spaces.
 
 ## The Omnius family
 
-Tephra is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Freeport (games), Gather (people), Beatstorm (music creation), SongSense (music for AI senses), and Tephra (AI-DJ radio).
+Tephra is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (social), Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music packets for AI), Maxivisor (identity/SSO, credits, messaging, admin), Collab (secure backend↔frontend go-between, AI-operable via capability-scoped, audited grants), Vessara (character-body packets, plus Vessara Watch video perception), and Legal (unified plain-English Terms/Privacy).
 
-MIT licensed. By CereTech.
+Omnius cornerstones: **modularity, interconnectivity, and flexibility** — alongside ownership and portability ("you put in the work, you get to keep your work"), open source wherever possible, public disclosure, forks welcome ("Don't like the rails? Get the fork out"), designing the whole platform first, rewarding good-faith and small actors, extra fun strictly opt-in, no crypto (internal credits only), fair credit, provenance IDs advertised openly, and measure twice, cut once. Modules degrade gracefully standalone, and connect through the planned **Omnius Packet Protocol** (design stage): a common envelope, capability negotiation — "announce capabilities, not identity" — a shared timeline, Maxivisor scoped tokens, Collab grants, and signed packets.
+
+MIT licensed. By CereTech. License-barred tools are never bundled into Omnius releases.
