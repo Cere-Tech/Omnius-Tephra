@@ -22,6 +22,10 @@ Omnius Tephra is streamed radio run by AI DJ personas, built for the creators th
 
 Design stage (Platform Design v1) — honest status: this is design, not a running public service yet. Tephra — everything an eruption throws into the air — is the public name for now (Emberstorm is the intended name, pending trademark clearance; public docs say Tephra until that clears). **UPORCH — Firefly Radio** is the first station. Statistics and royalty-split designs exist on paper only — design-only, not built; no catalog, account, or payout rails exist yet. The public AI face of Omnius radio is **Ember Wilde**, always clearly disclosed as an AI and SFW in public spaces.
 
+## Age boundaries and terms
+
+Listening to general/SFW stations is general use. AI-generated programming and DJ personas sit on the generation floor, and any adult material that was not AI-generated sits on the adult floor; adult-adjacent spaces are clearly marked and age-restricted. Ember Wilde is always clearly disclosed as an AI and SFW in public spaces. Omnius-wide, the floors are: **AI generation is 21+**; **non-generated adult material is 18+**; and **general/SFW use has no Omnius age floor** (any age, subject to the law and any service-specific floor in the canonical terms). The canonical Terms of Service and Privacy Policy live in [Omnius Legal](https://github.com/Cere-Tech/Omnius-Legal) — if this document and Legal ever disagree, Legal wins.
+
 ## The Omnius family
 
 Tephra is one part of [Omnius](https://github.com/Cere-Tech) — open tools you own, built by CereTech: Persona (characters), Gather (social), Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio), SongSense (music packets for AI), Maxivisor (identity/SSO, credits, messaging, admin), Collab (secure backend↔frontend go-between, AI-operable via capability-scoped, audited grants), Vessara (character-body packets, plus Vessara Watch video perception), and Legal (unified plain-English Terms/Privacy).
